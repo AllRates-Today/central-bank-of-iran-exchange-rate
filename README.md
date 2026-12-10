@@ -32,57 +32,57 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-09 by Central Bank of Iran — 47 rates. Updated 2026-12-09.</summary>
+<summary>Table as text: published 2026-12-10 by Central Bank of Iran — 47 rates. Updated 2026-12-10.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | IRR | reference | 545467 |
-| AFN | IRR | reference | 30267 |
-| AMD | IRR | reference | 5568.65 |
-| AUD | IRR | reference | 1316490 |
-| AZN | IRR | reference | 1178367 |
-| BDT | IRR | reference | 16071.28 |
-| BHD | IRR | reference | 5327734 |
-| BYN | IRR | reference | 658393 |
-| CAD | IRR | reference | 1405535 |
-| CHF | IRR | reference | 2342912 |
-| CNY | IRR | reference | 300164 |
-| DKK | IRR | reference | 291312 |
-| EUR | IRR | reference | 2177238 |
-| GBP | IRR | reference | 2606100 |
-| GEL | IRR | reference | 774181 |
-| HKD | IRR | reference | 255795 |
-| IDR | IRR | reference | 108.984 |
-| INR | IRR | reference | 21635 |
-| IQD | IRR | reference | 1321.4 |
-| JOD | IRR | reference | 2825427 |
-| JPY | IRR | reference | 12467.02 |
-| KRW | IRR | reference | 1517.909 |
-| KWD | IRR | reference | 6425925 |
-| KZT | IRR | reference | 4303.69 |
-| LKR | IRR | reference | 6015.6 |
-| LYD | IRR | reference | 308179 |
-| MMK | IRR | reference | 954 |
-| MYR | IRR | reference | 483637 |
-| NOK | IRR | reference | 202943 |
-| NPR | IRR | reference | 13515.71 |
-| NZD | IRR | reference | 1084004 |
-| OMR | IRR | reference | 5204384 |
-| PHP | IRR | reference | 31226.38 |
-| PKR | IRR | reference | 7250.32 |
-| QAR | IRR | reference | 550337 |
-| RUB | IRR | reference | 23905 |
-| SAR | IRR | reference | 534194 |
-| SEK | IRR | reference | 193615 |
-| SGD | IRR | reference | 1549008 |
-| SYP | IRR | reference | 16417 |
-| THB | IRR | reference | 59199.35 |
-| TJS | IRR | reference | 215988 |
-| TMT | IRR | reference | 572386 |
-| TRY | IRR | reference | 39243 |
-| USD | IRR | reference | 2003228 |
-| VES | IRR | reference | 2142 |
-| ZAR | IRR | reference | 114878 |
+| AED | IRR | reference | 546558 |
+| AFN | IRR | reference | 30342 |
+| AMD | IRR | reference | 5591.06 |
+| AUD | IRR | reference | 1325021 |
+| AZN | IRR | reference | 1180715 |
+| BDT | IRR | reference | 16119.19 |
+| BHD | IRR | reference | 5338391 |
+| BYN | IRR | reference | 664823 |
+| CAD | IRR | reference | 1403587 |
+| CHF | IRR | reference | 2350087 |
+| CNY | IRR | reference | 300713 |
+| DKK | IRR | reference | 292023 |
+| EUR | IRR | reference | 2182716 |
+| GBP | IRR | reference | 2618132 |
+| GEL | IRR | reference | 776778 |
+| HKD | IRR | reference | 256400 |
+| IDR | IRR | reference | 109.272 |
+| INR | IRR | reference | 21684 |
+| IQD | IRR | reference | 1323.73 |
+| JOD | IRR | reference | 2831079 |
+| JPY | IRR | reference | 12457.81 |
+| KRW | IRR | reference | 1521.645 |
+| KWD | IRR | reference | 6403892 |
+| KZT | IRR | reference | 4281 |
+| LKR | IRR | reference | 6028 |
+| LYD | IRR | reference | 309036 |
+| MMK | IRR | reference | 956 |
+| MYR | IRR | reference | 485677 |
+| NOK | IRR | reference | 204134 |
+| NPR | IRR | reference | 13546.17 |
+| NZD | IRR | reference | 1090079 |
+| OMR | IRR | reference | 5214622 |
+| PHP | IRR | reference | 31298.58 |
+| PKR | IRR | reference | 7261.52 |
+| QAR | IRR | reference | 551438 |
+| RUB | IRR | reference | 24243 |
+| SAR | IRR | reference | 535263 |
+| SEK | IRR | reference | 194161 |
+| SGD | IRR | reference | 1553099 |
+| SYP | IRR | reference | 16453 |
+| THB | IRR | reference | 59280.3 |
+| TJS | IRR | reference | 216677 |
+| TMT | IRR | reference | 572113 |
+| TRY | IRR | reference | 39303 |
+| USD | IRR | reference | 2007235 |
+| VES | IRR | reference | 2144 |
+| ZAR | IRR | reference | 115612 |
 
 </details>
 
