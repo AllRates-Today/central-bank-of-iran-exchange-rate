@@ -32,7 +32,7 @@ The image is rendered live, so it follows the central bank's publications on npm
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-31 by Central Bank of Iran — 47 rates. Updated 2026-12-31.</summary>
+<summary>Table as text: published 2027-01-01 by Central Bank of Iran — 47 rates. Updated 2027-01-01.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
